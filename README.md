@@ -21,7 +21,7 @@ A local-first Python tool that turns Dota 2 matches into post-game coaching.
   OpenDota's stats, and keeps only compact match data
 - Working toward a fight win-probability model and movement review that flags questionable decisions
 
-### CS:GO replay parser & viewer *(with a friend)*
+### [CS:GO replay parser & viewer *(with a friend)*](https://github.com/decker757/counter-strike-analytics.git)
 Parses CS:GO demo files tick by tick and replays the whole match in a GUI, so you can watch every
 player's movement and the round's events play out.
 
@@ -29,11 +29,4 @@ player's movement and the round's events play out.
 Python · pandas · NumPy · SQLite · replay/demo parsing · data visualization · REST APIs
 
 ## 📫 Reach me
-Open an issue on any of my repos, or connect with me on [LinkedIn](#).
-
-Before posting:
-
-- CS:GO project: add its link once you know its repo URL (yours or your friend's) and fix the details if I got anything wrong. I only had your one-line description, so I kept it general. Credit your friend by their GitHub handle if they'd like that.
-- LinkedIn: replace the (#) link with your profile URL, or delete that line.
-- The Dota model: the README says "working toward" because it isn't trained yet. Change it to describe results once it is.
-- AMD: check that your internship agreement allows naming AMD on GitHub. Most do, but some teams ask you not to. If yours does, use "Software intern" with no company instead.
+Open an issue on any of my repos, or connect with me on [LinkedIn](https://www.linkedin.com/in/wen-hao-lau-196675350/).
